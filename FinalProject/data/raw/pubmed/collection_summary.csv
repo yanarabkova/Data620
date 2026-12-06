@@ -1,0 +1,2 @@
+search_start_date,search_end_date,download_count,original_search_count,unavailable_records,unique_records,journal_records,book_records,duplicate_records,missing_records,unexpected_records,xml_files,total_size_mb,retrieval_completeness_pct
+2000/01/01,2026/12/04,78472,78473,1,78472,78388,84,0,0,0,393,1166.49,99.9987
